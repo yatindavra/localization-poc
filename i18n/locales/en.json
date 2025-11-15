@@ -1,0 +1,10 @@
+{
+  "onboarding": {
+    "title": "Choose your language",
+    "continue": "Continue"
+  },
+  "home": {
+    "welcome": "Welcome",
+    "description": "This app is now localized."
+  }
+}
